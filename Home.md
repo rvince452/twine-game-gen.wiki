@@ -16,7 +16,7 @@ This repo tracks my progress in developing a general Twine game leveraging Tweeg
 
 As I have Copilot, I am playing with making it do as much works as possible. For example, I prompted Copilot like this:
 
-Look through all the twee files and collect all passages that are not referenced or included by any other passage. Then place them in 99_unused.twee.
+    Look through all the twee files and collect all passages that are not referenced or included by any other passage. Then place them in 99_unused.twee.
 
 See my Sugarcube patterns here:
 [[Twine‐Sugarcube-Cookbook]]
