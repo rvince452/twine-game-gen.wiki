@@ -21,5 +21,10 @@ As I have Copilot, I am playing with making it do as much works as possible. For
 See my Sugarcube patterns here:
 [[Twine‐Sugarcube-Cookbook]]
 
+Visual Code Extensions
+GitHub Actions
+Twee 3 Language Tools
+
+
 
 
