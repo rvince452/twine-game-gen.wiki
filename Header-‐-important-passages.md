@@ -4,6 +4,8 @@ Special passages of note are StoryTitle, StoryAuthor, StoryBanner and StoryDispl
 
 But there is one more critical one named StoryData. It declares the Twine version that you are using and Tweego must have this version as well so it can compile. More importantly there is a unique ifid identifier and that should be unique. To obtain a unique identifier, you can search the web for various generators. For example see  https://www.uuidgenerator.net/guid
 
+There is another important element of StoryData, it is named "start" and the value should be the name of the starting passage. I have named my simply "Start". You will see that I do have a passage named Start in a different .twee file.
+
 
     :: StoryTitle
     General Game
