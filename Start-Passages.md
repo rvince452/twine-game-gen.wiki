@@ -15,16 +15,20 @@ Below, you can see I have declared:
 1. A variable named $debug and set it to true
 1. A variable named $inventory and set it to an empty array/list 
 
-    :: Start
-
-    You are at the start of the game. But nowhere to go except to follow the road
-    [[Follow the road to the house|loc-forest-driveway]]
-    [[Enter the forest|loc-forest-general]]
 
 
-    :: StoryInit {"position":"1800,425","size":"100,200"}
+```
+:: Start
+
+You are at the start of the game. But nowhere to go except to follow the road
+[[Follow the road to the house|loc-forest-driveway]]
+[[Enter the forest|loc-forest-general]]
 
 
-    <<set $debug to true>>
-    <<set $inventory to []>>
+:: StoryInit {"position":"1800,425","size":"100,200"}
 
+
+<<set $debug to true>>
+<<set $inventory to []>>
+
+```
