@@ -1,4 +1,4 @@
-! Start of Game
+!Start of Game
 
 The are some important passages related to the start of the game. I place these in a .twee file named start.
 
