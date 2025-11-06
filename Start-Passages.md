@@ -4,7 +4,7 @@ The are some important passages related to the start of the game. I place these 
 
 ## The Start passages
 
-This is the starting passage for the game. It's name is specified in the "start" attribute of the StoryData passage. See header.
+This is the starting passage for the game. It's name is specified in the "start" attribute of the StoryData passage. See [[Header - Important Passages]].
 My StoryData.start is "Start" and so that is the name of the passage that Twine will look for and will start the game there. See my example below.
 
 ## The StoryInit passage
