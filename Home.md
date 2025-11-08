@@ -26,8 +26,8 @@ GitHub Actions
 Twee 3 Language Tools
 
 Development Iterations:
-[[Iteration 1]]
-[[Iteration 2]]
+1. [[Iteration 1]]
+1. [[Iteration 2]]
 
 
 
