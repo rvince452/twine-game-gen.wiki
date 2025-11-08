@@ -15,4 +15,4 @@ Notes:
 *There is a Start passage but nothing further.
 *There is a footer and some debug text but we will talk about that later, similar to the menu in the sidebar (Inventory, Characters and Status)
 
-<img width="1477" height="786" alt="image" src="https://github.com/user-attachments/assets/6a168ce9-97a4-4b55-965f-e68d2d48aaa8" />
+<img width="1477" height="786" alt="image" src="https://github.com/user-attachments/assets/85e13a97-8838-4f7b-b163-22c13bbc7a63" />
