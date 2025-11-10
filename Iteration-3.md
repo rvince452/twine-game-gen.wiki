@@ -7,6 +7,12 @@
 1. Add inventory macros and split into separate files
 1. Change Visual Code settings so that word wrap is on as a default
 
+<img width="1736" height="791" alt="image" src="https://github.com/user-attachments/assets/bdaba92c-e397-46e2-9b6c-50af38f14d3a" />
+
+<img width="1252" height="778" alt="image" src="https://github.com/user-attachments/assets/d022cebc-eb9f-4e1f-8c27-184a09e2e2c8" />
+
+
+
 Use AI to generate a better banner picture (an old door to represent choices)
 ## Use AI to generate a better banner picture (an old door to represent choices)
 I asked ChatGPT to create a picture of a door with an old wooden door with a peephole. I resized that to use as my new game banner. Looks much better, right?
