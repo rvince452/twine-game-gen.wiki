@@ -62,5 +62,36 @@ Display in Game:
 
 
 ## Handling annoying line breaks 
+Once my game starts to be functional, I started to notice how bad it looks and the biggest problem was all of the vertical space - lots of extra blank lines in the game output. The primary cause is that every macro I enter could cause a line break.
+For example's let's say I enter the following:
+```
+<<set $flag to 0>>
+<<if $flag is 999>>
+This line does not happen
+<</if>>
+```
+This block should not output anything, because $flag is set to 0 and s the if block should not execute. But in typing this block, I have entered 4 lines and so 4 line feeds and thus the output would be 4 blank lines.
+
+One solution is to enter a '\' character at the end of each line. This will prevent the line break. I do not add a \ after my output but it will not cause a blank line because the body of the if will not be written.
+
+```
+<<set $flag to 0>>\
+<<if $flag is 999>>\
+This line does not happen
+<</if>>\
+```
 ## Add inventory macros and split into separate files
+I have introduced a macro named 'makeSpeakerMacro' and then later I use that macro. It works at the start as it is in the same .js file. But, as I add more and more js code, eventually I would want to place them in separate files. To make sure that the dependencies are loaded first, I place the dependencies in files that are named alphabetically before the others.
+01_macro.js
+02_game.js (uses the macros in 01_macro.js)
+
 ## Change Visual Code settings so that word wrap is on as a default
+In working with twee files, I am often typing text that goes beyond a page width. That is okay for the game because the text will be wrapped to fit the game window.
+But in reviewing/debugging that text, it is very annoying as I had to scroll over. So in Visual Code, I have to press ALT+Z to toggle word wrapping for that file. After a while, I got tired of doing this on every file. I found a setting  that can be added once that will ensure the default setting for a new file is to have word-wrapping ON. 
+
+.vscode/settings.json
+````
+{
+    "editor.wordWrap": "on"
+}
+```` 
