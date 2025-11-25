@@ -2,11 +2,19 @@
 
 
 ### Navigation
-There are  many ways to navigate from one passage to another, but I am starting to use this method:
-    
-    [[describe passage->passage-name]]
-    Example [[My house->my-main-house]]
+There are  many ways to navigate from one passage to another - you can use [[]] syntax or the <<link>> macro. Here are the patterns I am following.
 
+To create a passage link to another passage:
+'''    
+    [[describe passage->passage-name]]
+    Example: 
+    [[My house->my-main-house]]
+'''
+
+To create a passage link to another passage AND change a variable. In this example, I increment the $hour variable before the user arrives at the new location
+'''
+    [[Follow the road to the house|loc-forest-driveway][$hour += 1]]
+'''
 
 #### Reasons:
 * This makes me think first of how I will describe a passage and THEN what I will name it.
