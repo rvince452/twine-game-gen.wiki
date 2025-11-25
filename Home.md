@@ -1,4 +1,5 @@
 # Twine Game Demo Wiki
+## Game development using Twine, Visual Code, Tweego, Github and AI/Copilot
 
 I have been working with [Twine](https://twinery.org/) as a platform for text game development. I have looked at many other platforms including Choicescript, squiffy and Renpy and they all have pros and cons - in the end, I want to be able to just write normal text that translates to what the user will see. I know I will need special statements and markup but that should not be required most of the time. With Twine, I can quickly create a new 'passage' simply by hitting return, typing ':: ' and then the name of my new passage.
 
@@ -18,6 +19,7 @@ Visual Code - to organize files and edit them.
 Visual Code extension for TWEE files (shows me mistakes I am making when writing passages) - Twee 3 Language Tools
 Github Repository - to save my code change and manage the history (so I can see what changes I made or go back and look at previous code)
 Github Actions - builds the game online for me - though I can also build it on my PC
+Copilot/AI - to perform some manual tasks, create some images and flesh out or initialize descriptive text.
 
 
 I am using the Sugarcube 2 format of Twine. See my Sugarcube patterns here:
