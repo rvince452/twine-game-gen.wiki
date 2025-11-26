@@ -1,10 +1,11 @@
 # Back vs Return Macro
+```
 <<back>>
 <<return>>
-
+```
 ## Short advice
-1. <<back>> is essentially an 'undo'. Not only passage history but variable state. 
-1. <<return>> means 'go back to the 'previous passage'. It can be handy but make sure you understand all the possibilities for 'previous passage'
+1. **back** is essentially an 'undo'. Not only passage history but variable state. 
+1. **return** means 'go back to the 'previous passage'. It can be handy but make sure you understand all the possibilities for 'previous passage'
 
 ## Example
 You have 3 passages: START, A and B. You can go from START to A; from A to B.
