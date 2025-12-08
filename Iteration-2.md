@@ -1,4 +1,4 @@
-In Iteration 2, we didn't do much work ourselves. Instead we asked AI to do it. The result was a large number of new locations, objects and characters - all created by AI. Now our game can be navigated. Again, this is all AI, I did not put in any links - it might not be exactly how I want it, but it saves me a ton of work to flesh out the world.
+In Iteration 2, I didn't do much work; instead I asked AI to do it. The result was a large number of new locations, objects and characters - all created by AI. Now our game can be navigated. Again, this is all AI, I did not put in any links - it might not be exactly how I want it, but it saves me a ton of work to flesh out the world.
 AI even created md files containing details of what was added and suggestions for further details.
 
 <img width="700" height="112" alt="image" src="https://github.com/user-attachments/assets/2d07c36f-8e51-408e-8321-4d36c2686f54" />
@@ -14,3 +14,5 @@ Again, not so beautiful but still nice to start:
 
 
 All the AI prompts and resulting files are in folder **copilot_prompts**
+
+To see the code for this iteration, look at the branch of the same name.
