@@ -3,9 +3,11 @@
 <<back>>
 <<return>>
 ```
-## Short advice
-1. **back** is essentially an 'undo'. Not only passage history but variable state. Use this only if you really mean 'undo'. Also there can be problems if the source passage has any change in state.
+## Explanation and Advice
+1. **back** is essentially an 'undo'. This command will undo not only passage history but variable state. Use this only if you really mean 'undo'. Most Twine games have a 'back' arrow in the left panel that will allow the user to perform multiple undos but this can cause problems. See explanation below.
+ADVICE - do not use back unless you really mean 'undo'. For example: 'You have died, press back to go back to the previous screen and try a different option'
 1. **return** means 'go back to the 'previous passage'. It can be handy but make sure you understand all the possibilities for 'previous passage' including any links introduced by a menu/footer.
+ADVICE - return seems like a shortcut to having to code a link back, but it can be tricky to use  as explained below. My advice is not to use it in general.
 
 ## Example
 You have 3 passages: START, A and B. You can go from START to A; from A to B.
@@ -37,13 +39,15 @@ Go from START to A to B. You should note the following:
 | 2        | A        | START        |
 | 3        | B        | A            |
 
-Use back macro starting in B and then in A. You should end up in START
+BACK EXAMPLE: Use back macro starting in B and then in A. You should end up in START
 | COUNT    | Passage  | Prev Passage |
 |----------|----------|--------------|
 | 2        | A        | START        |
 | 1        | START    | n/a          |
 
+You can see that back acted like an UNDO. The COUNT/Passage and Previous Passage were reset to as they were.
 
+RETURN EXAMPLE
 Now, again, go from START to A to B. The COUNT will be at 3. Now use the return macros starting in B and then in A. 
 | COUNT    | Passage  | Prev Passage |
 |----------|----------|--------------|
