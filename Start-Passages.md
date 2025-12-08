@@ -1,11 +1,10 @@
 # Start of Game
 
-The are some important passages related to the start of the game. I place these in a .twee file named start.
+Here we discuss the passages that are important to the beginning of the game. You should also review the special passage named 'StoryData' as that passage sets the name of the starting passage. See [[Special/Header passages|Header-‐-important-passages]]
 
 ## The Start passages
 
-This is the starting passage for the game. It's name is specified in the "start" attribute of the StoryData passage. See [[Header - Important Passages]].
-My StoryData.start is "Start" and so that is the name of the passage that Twine will look for and will start the game there. See my example below.
+This is the starting passage for the game. Its name is specified in the "start" attribute of the StoryData passage. In my example, it is named simply as 'Start'. See my example below. Passage names are case sensitive!
 
 ## The StoryInit passage
 
