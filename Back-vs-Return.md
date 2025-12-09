@@ -1,4 +1,6 @@
 # Back vs Return Macro
+<img width="1347" height="457" alt="image" src="https://github.com/user-attachments/assets/b8aa38b2-b280-4d91-bb76-1d2331fca1cc" />
+
 ```
 <<back>>
 <<return>>
